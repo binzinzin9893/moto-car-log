@@ -27,6 +27,10 @@ int notificationIdForKey(String key) {
 /// - iOS: permission requests happen through [requestPermissions]; the
 ///   initialization settings below deliberately do NOT request at startup so
 ///   the prompt can appear in context (SPEC section 5.1).
+/// - Windows: toast notifications via the plugin's Windows implementation.
+///   Known platform limit: without MSIX package identity, `cancel` is a
+///   no-op on Windows, so a reminder rescheduled there may still show its
+///   earlier toast; in-app reminder lists always reflect current data.
 ///
 /// Behaviour on a real device (permission prompts, exact-alarm delivery,
 /// reboot rescheduling) is NOT verified in the build sandbox — see the
@@ -78,6 +82,15 @@ class LocalNotificationsScheduler implements NotificationScheduler {
         requestSoundPermission: false,
         requestBadgePermission: false,
       ),
+      windows: WindowsInitializationSettings(
+        // Working title / temporary bundle id — official store name
+        // pending owner decision; rename together with the bundle id.
+        appName: 'Moto/Car Log',
+        appUserModelId: 'com.motocarlog.moto_car_log',
+        // Fixed activation-callback GUID for this app; must stay stable
+        // across releases or scheduled toasts lose their identity.
+        guid: '3d71b6bb-7012-4df1-9331-2748878ca4ca',
+      ),
     );
     await _plugin.initialize(settings: settings);
     _initialized = true;
@@ -128,6 +141,7 @@ class LocalNotificationsScheduler implements NotificationScheduler {
         priority: Priority.high,
       ),
       iOS: const DarwinNotificationDetails(),
+      windows: const WindowsNotificationDetails(),
     );
 
     try {

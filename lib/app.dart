@@ -138,6 +138,27 @@ class _MotoCarLogAppState extends State<MotoCarLogApp> {
         theme: AppTheme.light(),
         darkTheme: AppTheme.dark(),
         themeMode: ThemeMode.system,
+        // Desktop (Windows) minimal adaptation: cap the content column
+        // so lists/forms do not stretch across a wide window. Below the
+        // threshold (phones, small windows) layout is untouched.
+        builder: (context, child) {
+          return LayoutBuilder(
+            builder: (context, constraints) {
+              if (constraints.maxWidth <= 820 || child == null) {
+                return child ?? const SizedBox.shrink();
+              }
+              return ColoredBox(
+                color: Theme.of(context).colorScheme.surfaceContainerLowest,
+                child: Center(
+                  child: ConstrainedBox(
+                    constraints: const BoxConstraints(maxWidth: 760),
+                    child: child,
+                  ),
+                ),
+              );
+            },
+          );
+        },
         home: (strings == null || controller == null)
             ? const Scaffold(body: Center(child: CircularProgressIndicator()))
             : _showOnboarding

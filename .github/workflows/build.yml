@@ -1,4 +1,4 @@
-name: Build Moto/Car Log (iOS IPA + Android APK)
+name: Build Moto/Car Log (iOS IPA + Android APK + Windows)
 
 # Manual trigger only: run from the Actions tab when a test build is needed.
 # Same proven shape as Pantry Expiry's workflow.
@@ -87,4 +87,47 @@ jobs:
         with:
           name: MotoCarLog-Android-apk
           path: build/app/outputs/flutter-apk/app-release.apk
+          retention-days: 14
+
+  build-windows:
+    name: Windows release zip
+    runs-on: windows-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Flutter (match local toolchain)
+        uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.50.2'
+          channel: 'stable'
+          cache: true
+
+      - name: Enable Windows desktop
+        run: flutter config --enable-windows-desktop
+
+      - name: Install dependencies
+        run: flutter pub get
+
+      - name: Verify (analyze + test)
+        run: |
+          flutter analyze
+          flutter test
+
+      - name: Build Windows release
+        run: flutter build windows --release
+
+      # Zip the whole Release folder: MotoCarLog.exe needs its DLLs and
+      # the data/ flutter_assets folder beside it to run.
+      - name: Package Windows zip
+        shell: pwsh
+        run: |
+          Compress-Archive -Path build/windows/x64/runner/Release/* -DestinationPath MotoCarLog-Windows.zip
+          Get-Item MotoCarLog-Windows.zip | Select-Object Name, Length
+
+      - name: Upload Windows artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: MotoCarLog-Windows-zip
+          path: MotoCarLog-Windows.zip
           retention-days: 14
