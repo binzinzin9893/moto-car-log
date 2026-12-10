@@ -1,0 +1,772 @@
+{
+ "meta": {
+  "version": 1,
+  "note": "Moto/Car Log UI catalogue. Every user-visible string lives here with vi+en; coverage test gates completeness."
+ },
+ "strings": {
+  "app_name": {
+   "vi": "Moto/Car Log",
+   "en": "Moto/Car Log"
+  },
+  "nav_home": {
+   "vi": "Trang chủ",
+   "en": "Home"
+  },
+  "nav_reminders": {
+   "vi": "Nhắc việc",
+   "en": "Reminders"
+  },
+  "nav_fuel": {
+   "vi": "Đổ xăng",
+   "en": "Fuel"
+  },
+  "nav_expenses": {
+   "vi": "Chi phí",
+   "en": "Expenses"
+  },
+  "nav_settings": {
+   "vi": "Cài đặt",
+   "en": "Settings"
+  },
+  "btn_save": {
+   "vi": "Lưu",
+   "en": "Save"
+  },
+  "btn_cancel": {
+   "vi": "Huỷ",
+   "en": "Cancel"
+  },
+  "btn_add": {
+   "vi": "Thêm",
+   "en": "Add"
+  },
+  "btn_delete": {
+   "vi": "Xoá",
+   "en": "Delete"
+  },
+  "btn_edit": {
+   "vi": "Sửa",
+   "en": "Edit"
+  },
+  "btn_done": {
+   "vi": "Đã làm",
+   "en": "Done"
+  },
+  "btn_snooze": {
+   "vi": "Nhắc lại sau 7 ngày",
+   "en": "Remind me in 7 days"
+  },
+  "btn_undo": {
+   "vi": "Hoàn tác",
+   "en": "Undo"
+  },
+  "btn_next": {
+   "vi": "Tiếp",
+   "en": "Next"
+  },
+  "btn_get_started": {
+   "vi": "Bắt đầu",
+   "en": "Get started"
+  },
+  "btn_close": {
+   "vi": "Đóng",
+   "en": "Close"
+  },
+  "language_name_vi": {
+   "vi": "Tiếng Việt",
+   "en": "Tiếng Việt"
+  },
+  "language_name_en": {
+   "vi": "English",
+   "en": "English"
+  },
+  "onboard_1_title": {
+   "vi": "Xe của bạn, không quên mốc nào",
+   "en": "Your vehicle, no missed milestone"
+  },
+  "onboard_1_body": {
+   "vi": "App nhắc bảo dưỡng theo số km và theo tháng — cái nào đến trước nhắc cái đó, kèm hạn bảo hiểm và đăng kiểm.",
+   "en": "Maintenance reminders by distance and by time — whichever comes first — plus insurance and inspection expiry dates."
+  },
+  "onboard_2_title": {
+   "vi": "Đổ xăng là có dự báo",
+   "en": "Fuel up, get forecasts"
+  },
+  "onboard_2_body": {
+   "vi": "Ghi lại mỗi lần đổ xăng, app tự tính mức tiêu hao và dự báo ngày chạm mốc bảo dưỡng theo nhịp chạy của bạn.",
+   "en": "Log each fill-up and the app computes consumption and forecasts maintenance dates from your driving pace."
+  },
+  "onboard_3_title": {
+   "vi": "Riêng tư, không tài khoản",
+   "en": "Private, no account"
+  },
+  "onboard_3_body": {
+   "vi": "Mọi dữ liệu xe nằm trên máy của bạn, dùng hoàn toàn ngoại tuyến. Chọn xe theo hãng/dòng để nạp bộ mốc bảo dưỡng của hãng.",
+   "en": "All vehicle data stays on your device and works fully offline. Pick your make and model to load the manufacturer's service schedule."
+  },
+  "home_title": {
+   "vi": "Xe của bạn",
+   "en": "Your vehicle"
+  },
+  "home_no_vehicle": {
+   "vi": "Chưa có xe nào. Thêm chiếc xe đầu tiên để bắt đầu theo dõi.",
+   "en": "No vehicles yet. Add your first vehicle to start tracking."
+  },
+  "home_add_vehicle": {
+   "vi": "Thêm xe",
+   "en": "Add vehicle"
+  },
+  "home_odometer": {
+   "vi": "Số km hiện tại",
+   "en": "Current odometer"
+  },
+  "home_odometer_unknown": {
+   "vi": "Chưa có số km — hãy nhập khi đổ xăng để app dự báo mốc bảo dưỡng.",
+   "en": "No odometer yet — enter it when you fuel up so the app can forecast maintenance."
+  },
+  "home_upcoming": {
+   "vi": "Việc sắp tới",
+   "en": "Upcoming"
+  },
+  "home_no_upcoming": {
+   "vi": "Chưa có việc nào sắp tới.",
+   "en": "Nothing coming up."
+  },
+  "home_month_expense": {
+   "vi": "Chi phí tháng này",
+   "en": "This month's cost"
+  },
+  "home_quick_fuel": {
+   "vi": "Ghi đổ xăng",
+   "en": "Log fuel"
+  },
+  "home_quick_expense": {
+   "vi": "Ghi chi phí",
+   "en": "Log expense"
+  },
+  "home_quick_km": {
+   "vi": "Nhập số km",
+   "en": "Update odometer"
+  },
+  "home_consumption": {
+   "vi": "Tiêu hao trung bình",
+   "en": "Average consumption"
+  },
+  "home_cost_per_km": {
+   "vi": "Chi phí/km",
+   "en": "Cost per km"
+  },
+  "home_per_100km": {
+   "vi": "{value} lít/100 km",
+   "en": "{value} L/100 km"
+  },
+  "home_km_value": {
+   "vi": "{value} km",
+   "en": "{value} km"
+  },
+  "home_vehicle_detail": {
+   "vi": "Hồ sơ xe & giấy tờ",
+   "en": "Vehicle profile & documents"
+  },
+  "vehicle_pick_brand": {
+   "vi": "Chọn hãng xe",
+   "en": "Choose make"
+  },
+  "vehicle_pick_model": {
+   "vi": "Chọn dòng xe",
+   "en": "Choose model"
+  },
+  "vehicle_other_manual": {
+   "vi": "Xe khác / nhập tay",
+   "en": "Other vehicle / enter manually"
+  },
+  "vehicle_generic_note": {
+   "vi": "Bộ mốc tham khảo chung — không phải khuyến cáo của hãng xe này.",
+   "en": "Generic reference schedule — not a manufacturer recommendation for this vehicle."
+  },
+  "vehicle_template_preview": {
+   "vi": "Bộ mốc bảo dưỡng sẽ nạp",
+   "en": "Service schedule to be loaded"
+  },
+  "vehicle_source_label": {
+   "vi": "Nguồn: {source}",
+   "en": "Source: {source}"
+  },
+  "confidence_verified": {
+   "vi": "Có căn cứ",
+   "en": "Verified"
+  },
+  "confidence_unverified": {
+   "vi": "Chưa kiểm chứng chéo",
+   "en": "Not yet cross-checked"
+  },
+  "confidence_estimate": {
+   "vi": "Ước tính mẫu",
+   "en": "Sample estimate"
+  },
+  "vehicle_form_title_add": {
+   "vi": "Thêm xe",
+   "en": "Add vehicle"
+  },
+  "vehicle_form_title_edit": {
+   "vi": "Sửa hồ sơ xe",
+   "en": "Edit vehicle"
+  },
+  "field_vehicle_name": {
+   "vi": "Tên gọi của xe",
+   "en": "Vehicle nickname"
+  },
+  "field_brand": {
+   "vi": "Hãng",
+   "en": "Make"
+  },
+  "field_model": {
+   "vi": "Dòng xe",
+   "en": "Model"
+  },
+  "field_year": {
+   "vi": "Năm sản xuất",
+   "en": "Year"
+  },
+  "field_plate": {
+   "vi": "Biển số",
+   "en": "License plate"
+  },
+  "field_vin": {
+   "vi": "Số khung",
+   "en": "VIN"
+  },
+  "field_engine_no": {
+   "vi": "Số máy",
+   "en": "Engine number"
+  },
+  "field_color": {
+   "vi": "Màu xe",
+   "en": "Color"
+  },
+  "field_start_date": {
+   "vi": "Ngày bắt đầu dùng",
+   "en": "Start date"
+  },
+  "field_start_odometer": {
+   "vi": "Số km ngày đầu",
+   "en": "Starting odometer (km)"
+  },
+  "field_note": {
+   "vi": "Ghi chú",
+   "en": "Note"
+  },
+  "field_name_required": {
+   "vi": "Vui lòng nhập tên gọi của xe.",
+   "en": "Please enter a vehicle nickname."
+  },
+  "vehicle_delete_confirm": {
+   "vi": "Xoá xe này cùng toàn bộ lịch sử của nó?",
+   "en": "Delete this vehicle and all its history?"
+  },
+  "vehicle_deleted": {
+   "vi": "Đã xoá xe",
+   "en": "Vehicle deleted"
+  },
+  "vehicle_type_car": {
+   "vi": "Ô tô",
+   "en": "Car"
+  },
+  "vehicle_type_motorbike": {
+   "vi": "Xe máy",
+   "en": "Motorbike"
+  },
+  "field_vehicle_type": {
+   "vi": "Loại xe",
+   "en": "Vehicle type"
+  },
+  "docs_title": {
+   "vi": "Giấy tờ & dịch vụ kèm xe",
+   "en": "Documents & attached services"
+  },
+  "docs_empty": {
+   "vi": "Chưa có giấy tờ nào. Thêm bảo hiểm, đăng kiểm để app nhắc hạn.",
+   "en": "No documents yet. Add insurance or inspection so the app can remind you."
+  },
+  "docs_add": {
+   "vi": "Thêm giấy tờ",
+   "en": "Add document"
+  },
+  "docs_expiry": {
+   "vi": "Hết hạn: {date}",
+   "en": "Expires: {date}"
+  },
+  "docs_no_expiry": {
+   "vi": "Chưa nhập ngày hết hạn — đối chiếu giấy thật.",
+   "en": "No expiry date yet — check the paper document."
+  },
+  "docs_disclaimer": {
+   "vi": "Ngày hết hạn theo giấy tờ bạn nhập — đối chiếu bản gốc khi có thay đổi.",
+   "en": "Expiry dates come from what you enter — check the original document when things change."
+  },
+  "doc_type_body_insurance": {
+   "vi": "Bảo hiểm thân vỏ",
+   "en": "Body insurance"
+  },
+  "doc_type_liability_insurance": {
+   "vi": "Bảo hiểm TNDS bắt buộc",
+   "en": "Mandatory liability insurance"
+  },
+  "doc_type_inspection": {
+   "vi": "Đăng kiểm",
+   "en": "Vehicle inspection"
+  },
+  "doc_type_road_fee": {
+   "vi": "Phí bảo trì đường bộ",
+   "en": "Road maintenance fee"
+  },
+  "doc_type_service": {
+   "vi": "Dịch vụ kèm xe",
+   "en": "Attached service"
+  },
+  "doc_type_other": {
+   "vi": "Giấy tờ khác",
+   "en": "Other document"
+  },
+  "field_doc_type": {
+   "vi": "Loại giấy tờ",
+   "en": "Document type"
+  },
+  "field_doc_name": {
+   "vi": "Tên giấy tờ/dịch vụ",
+   "en": "Document/service name"
+  },
+  "field_doc_start": {
+   "vi": "Ngày bắt đầu",
+   "en": "Start date"
+  },
+  "field_doc_expiry": {
+   "vi": "Ngày hết hạn",
+   "en": "Expiry date"
+  },
+  "field_doc_reminder": {
+   "vi": "Nhắc trước hạn",
+   "en": "Remind before expiry"
+  },
+  "reminders_title": {
+   "vi": "Nhắc việc",
+   "en": "Reminders"
+  },
+  "reminders_empty": {
+   "vi": "Chưa có nhắc việc nào cho xe này.",
+   "en": "No reminders for this vehicle yet."
+  },
+  "reminders_add_custom": {
+   "vi": "Tạo nhắc tuỳ chỉnh",
+   "en": "Create custom reminder"
+  },
+  "reminder_overdue": {
+   "vi": "Quá hạn {days} ngày",
+   "en": "{days} days overdue"
+  },
+  "reminder_due_today": {
+   "vi": "Đến hạn hôm nay",
+   "en": "Due today"
+  },
+  "reminder_in_days": {
+   "vi": "Còn {days} ngày",
+   "en": "In {days} days"
+  },
+  "reminder_km_left": {
+   "vi": "Còn khoảng {km} km",
+   "en": "About {km} km left"
+  },
+  "reminder_forecast": {
+   "vi": "Dự báo {date}",
+   "en": "Forecast {date}"
+  },
+  "reminder_by_time": {
+   "vi": "theo mốc thời gian",
+   "en": "by time limit"
+  },
+  "reminder_by_km": {
+   "vi": "theo mốc quãng đường",
+   "en": "by distance"
+  },
+  "reminder_customized": {
+   "vi": "Đã tuỳ chỉnh",
+   "en": "Customized"
+  },
+  "reminder_disabled": {
+   "vi": "Đang tắt",
+   "en": "Off"
+  },
+  "reminder_done_toast": {
+   "vi": "Đã ghi nhận hoàn thành",
+   "en": "Marked as done"
+  },
+  "reminder_snoozed_toast": {
+   "vi": "Sẽ nhắc lại sau 7 ngày",
+   "en": "Will remind again in 7 days"
+  },
+  "reminder_form_title_add": {
+   "vi": "Tạo nhắc việc",
+   "en": "Create reminder"
+  },
+  "reminder_form_title_edit": {
+   "vi": "Sửa nhắc việc",
+   "en": "Edit reminder"
+  },
+  "field_reminder_name": {
+   "vi": "Tên việc",
+   "en": "Task name"
+  },
+  "field_reminder_kind": {
+   "vi": "Loại nhắc",
+   "en": "Reminder type"
+  },
+  "kind_date": {
+   "vi": "Theo ngày",
+   "en": "By date"
+  },
+  "kind_km": {
+   "vi": "Theo số km",
+   "en": "By distance"
+  },
+  "kind_combined": {
+   "vi": "Kết hợp (cái nào đến trước)",
+   "en": "Combined (whichever first)"
+  },
+  "field_interval_months": {
+   "vi": "Chu kỳ (tháng)",
+   "en": "Interval (months)"
+  },
+  "field_interval_km": {
+   "vi": "Chu kỳ (km)",
+   "en": "Interval (km)"
+  },
+  "field_base_date": {
+   "vi": "Ngày mốc gốc",
+   "en": "Base date"
+  },
+  "field_base_km": {
+   "vi": "Số km mốc gốc",
+   "en": "Base odometer (km)"
+  },
+  "field_reminder_enabled": {
+   "vi": "Đang bật",
+   "en": "Enabled"
+  },
+  "reminder_delete_confirm": {
+   "vi": "Xoá nhắc việc này?",
+   "en": "Delete this reminder?"
+  },
+  "reminder_history": {
+   "vi": "Lịch sử hoàn thành",
+   "en": "Completion history"
+  },
+  "reminder_no_forecast": {
+   "vi": "Chưa đủ dữ liệu để dự báo — hãy nhập số km khi đổ xăng.",
+   "en": "Not enough data to forecast — enter the odometer when you fuel up."
+  },
+  "reminder_stale_data": {
+   "vi": "Dữ liệu số km đã cũ — cập nhật số km để dự báo chính xác.",
+   "en": "Odometer data is stale — update it for an accurate forecast."
+  },
+  "fuel_title": {
+   "vi": "Nhật ký đổ xăng",
+   "en": "Fuel log"
+  },
+  "fuel_empty": {
+   "vi": "Chưa có lần đổ xăng nào.",
+   "en": "No fuel entries yet."
+  },
+  "fuel_add": {
+   "vi": "Ghi lần đổ xăng",
+   "en": "Log fill-up"
+  },
+  "fuel_edit": {
+   "vi": "Sửa lần đổ xăng",
+   "en": "Edit fill-up"
+  },
+  "field_fuel_date": {
+   "vi": "Ngày đổ",
+   "en": "Date"
+  },
+  "field_fuel_odometer": {
+   "vi": "Số km hiện tại",
+   "en": "Odometer (km)"
+  },
+  "field_fuel_litres": {
+   "vi": "Số lít",
+   "en": "Litres"
+  },
+  "field_fuel_total": {
+   "vi": "Tổng tiền (đ)",
+   "en": "Total cost (VND)"
+  },
+  "field_fuel_unit_price": {
+   "vi": "Đơn giá (đ/lít)",
+   "en": "Unit price (VND/L)"
+  },
+  "field_fuel_station": {
+   "vi": "Trạm xăng (không bắt buộc)",
+   "en": "Fuel station (optional)"
+  },
+  "field_fuel_full_tank": {
+   "vi": "Đổ đầy bình",
+   "en": "Full tank"
+  },
+  "fuel_odometer_decrease": {
+   "vi": "Số km nhỏ hơn lần ghi trước — kiểm tra lại, app không lưu số giảm.",
+   "en": "Odometer is lower than the previous entry — please check; decreasing values are not saved."
+  },
+  "fuel_invalid_number": {
+   "vi": "Vui lòng nhập số hợp lệ lớn hơn 0.",
+   "en": "Please enter a valid number greater than 0."
+  },
+  "fuel_deleted": {
+   "vi": "Đã xoá lần đổ xăng",
+   "en": "Fuel entry deleted"
+  },
+  "fuel_stats_consumption": {
+   "vi": "Tiêu hao: {value} lít/100 km",
+   "en": "Consumption: {value} L/100 km"
+  },
+  "fuel_stats_cost_km": {
+   "vi": "Chi phí xăng: {value} đ/km",
+   "en": "Fuel cost: {value} VND/km"
+  },
+  "fuel_stats_month": {
+   "vi": "Tháng này: {value} đ",
+   "en": "This month: {value} VND"
+  },
+  "fuel_full_tank_badge": {
+   "vi": "Đầy bình",
+   "en": "Full tank"
+  },
+  "fuel_litres_value": {
+   "vi": "{value} lít",
+   "en": "{value} L"
+  },
+  "expenses_title": {
+   "vi": "Sổ chi phí nuôi xe",
+   "en": "Running costs"
+  },
+  "expenses_empty": {
+   "vi": "Chưa có khoản chi phí nào.",
+   "en": "No expenses yet."
+  },
+  "expenses_add": {
+   "vi": "Ghi chi phí",
+   "en": "Log expense"
+  },
+  "expenses_edit": {
+   "vi": "Sửa chi phí",
+   "en": "Edit expense"
+  },
+  "expenses_month_total": {
+   "vi": "Tổng tháng này: {value} đ",
+   "en": "This month: {value} VND"
+  },
+  "expenses_by_category": {
+   "vi": "Theo loại (tháng này)",
+   "en": "By category (this month)"
+  },
+  "field_expense_category": {
+   "vi": "Loại chi phí",
+   "en": "Category"
+  },
+  "field_expense_amount": {
+   "vi": "Số tiền (đ)",
+   "en": "Amount (VND)"
+  },
+  "field_expense_date": {
+   "vi": "Ngày chi",
+   "en": "Date"
+  },
+  "field_expense_odometer": {
+   "vi": "Số km (không bắt buộc)",
+   "en": "Odometer (optional)"
+  },
+  "expense_deleted": {
+   "vi": "Đã xoá khoản chi phí",
+   "en": "Expense deleted"
+  },
+  "expense_from_fuel_note": {
+   "vi": "Khoản nhiên liệu tự sinh từ nhật ký đổ xăng — sửa ở tab Đổ xăng.",
+   "en": "Fuel costs come from the fuel log — edit them in the Fuel tab."
+  },
+  "cat_maintenance": {
+   "vi": "Bảo dưỡng/sửa chữa",
+   "en": "Maintenance/repair"
+  },
+  "cat_fuel": {
+   "vi": "Nhiên liệu",
+   "en": "Fuel"
+  },
+  "cat_insurance": {
+   "vi": "Bảo hiểm",
+   "en": "Insurance"
+  },
+  "cat_inspection_fee": {
+   "vi": "Đăng kiểm/phí đường bộ",
+   "en": "Inspection/road fee"
+  },
+  "cat_accessory": {
+   "vi": "Phụ kiện",
+   "en": "Accessories"
+  },
+  "cat_care": {
+   "vi": "Rửa xe/chăm sóc",
+   "en": "Wash/care"
+  },
+  "cat_parking": {
+   "vi": "Gửi xe",
+   "en": "Parking"
+  },
+  "cat_fine": {
+   "vi": "Phạt",
+   "en": "Fines"
+  },
+  "cat_other": {
+   "vi": "Khác",
+   "en": "Other"
+  },
+  "settings_title": {
+   "vi": "Cài đặt",
+   "en": "Settings"
+  },
+  "settings_language": {
+   "vi": "Ngôn ngữ",
+   "en": "Language"
+  },
+  "settings_reminder_time": {
+   "vi": "Giờ gửi nhắc việc",
+   "en": "Reminder time"
+  },
+  "settings_km_threshold": {
+   "vi": "Ngưỡng nhắc theo km",
+   "en": "Distance reminder threshold"
+  },
+  "settings_km_threshold_value": {
+   "vi": "{value} km",
+   "en": "{value} km"
+  },
+  "settings_country_pack": {
+   "vi": "Gói quốc gia mặc định",
+   "en": "Default country pack"
+  },
+  "settings_vehicles": {
+   "vi": "Quản lý xe",
+   "en": "Manage vehicles"
+  },
+  "settings_pro": {
+   "vi": "Gói Pro",
+   "en": "Pro plan"
+  },
+  "settings_pro_unlocked": {
+   "vi": "Đã mở khoá Pro (kiểm thử cục bộ)",
+   "en": "Pro unlocked (local testing)"
+  },
+  "settings_pro_locked": {
+   "vi": "Đang dùng bản Free",
+   "en": "On the free plan"
+  },
+  "settings_about": {
+   "vi": "Giới thiệu",
+   "en": "About"
+  },
+  "settings_about_body": {
+   "vi": "App quản lý xe ngoại tuyến: nhắc bảo dưỡng, nhật ký đổ xăng, sổ chi phí. Dữ liệu chỉ nằm trên máy của bạn.",
+   "en": "Offline vehicle log: maintenance reminders, fuel log and running costs. Your data stays on your device."
+  },
+  "paywall_title": {
+   "vi": "Nâng cấp Pro",
+   "en": "Go Pro"
+  },
+  "paywall_body": {
+   "vi": "Giới hạn bản Free và giá Pro đang chờ chốt — thanh toán chưa được kết nối. Đây là màn hình giữ chỗ.",
+   "en": "Free limits and Pro pricing are still to be decided — payments are not connected. This is a placeholder screen."
+  },
+  "paywall_unlock_testing": {
+   "vi": "Mở khoá Pro cục bộ (chỉ để kiểm thử)",
+   "en": "Unlock Pro locally (testing only)"
+  },
+  "paywall_vehicle_limit": {
+   "vi": "Bản Free đã chạm giới hạn số xe (tham số chờ chốt).",
+   "en": "The free plan vehicle limit has been reached (limit pending decision)."
+  },
+  "notif_channel_name": {
+   "vi": "Nhắc bảo dưỡng xe",
+   "en": "Vehicle reminders"
+  },
+  "notif_channel_description": {
+   "vi": "Nhắc mốc bảo dưỡng, bảo hiểm và đăng kiểm của xe.",
+   "en": "Reminders for vehicle maintenance, insurance and inspection."
+  },
+  "notif_date_title": {
+   "vi": "{vehicle}: {task} sắp hết hạn",
+   "en": "{vehicle}: {task} expiring soon"
+  },
+  "notif_date_body": {
+   "vi": "{task} của {vehicle} còn {days} ngày nữa hết hạn ({date}). Sắp xếp xử lý sớm để không bị gián đoạn.",
+   "en": "{task} for {vehicle} expires in {days} days ({date}). Arrange it early to avoid disruption."
+  },
+  "notif_overdue_title": {
+   "vi": "{vehicle}: {task} đã quá hạn",
+   "en": "{vehicle}: {task} is overdue"
+  },
+  "notif_overdue_body": {
+   "vi": "{task} của {vehicle} đã quá hạn {days} ngày (hạn {date}). Xử lý ngay và bấm 'Đã làm' sau khi xong.",
+   "en": "{task} for {vehicle} is {days} days overdue (due {date}). Handle it now and tap 'Done' when finished."
+  },
+  "notif_km_title": {
+   "vi": "{vehicle}: sắp tới mốc {task}",
+   "en": "{vehicle}: {task} coming up"
+  },
+  "notif_km_body": {
+   "vi": "{vehicle} còn khoảng {km} km nữa tới mốc {task} (dự báo {date} với nhịp chạy hiện tại). Đặt lịch bảo dưỡng trong ít ngày tới.",
+   "en": "{vehicle} has about {km} km left until {task} (forecast {date} at your current pace). Book a service in the next few days."
+  },
+  "notif_combined_time_body": {
+   "vi": "Đến hạn {task} cho {vehicle} theo mốc thời gian ({date}) — mốc quãng đường chưa tới. Xử lý trong tuần này.",
+   "en": "{task} is due for {vehicle} by the time limit ({date}) — the distance mark has not been reached. Handle it this week."
+  },
+  "notif_combined_km_body": {
+   "vi": "Đến hạn {task} cho {vehicle} theo mốc quãng đường: còn khoảng {km} km nữa. Đặt lịch bảo dưỡng trong ít ngày tới.",
+   "en": "{task} is due for {vehicle} by distance: about {km} km left. Book a service in the next few days."
+  },
+  "notif_group_title": {
+   "vi": "{vehicle}: {count} việc cần xử lý",
+   "en": "{vehicle}: {count} items to handle"
+  },
+  "notif_group_body": {
+   "vi": "Hôm nay {vehicle} có {count} việc: {items}. Mở app để xem chi tiết và đánh dấu từng việc.",
+   "en": "{vehicle} has {count} items today: {items}. Open the app for details and tick them off one by one."
+  },
+  "notif_action_done": {
+   "vi": "Đã làm",
+   "en": "Done"
+  },
+  "notif_action_snooze": {
+   "vi": "Nhắc lại sau 7 ngày",
+   "en": "Remind me in 7 days"
+  },
+  "common_loading": {
+   "vi": "Đang tải…",
+   "en": "Loading…"
+  },
+  "common_error": {
+   "vi": "Đã có lỗi xảy ra. Thử lại sau.",
+   "en": "Something went wrong. Please try again."
+  },
+  "field_required": {
+   "vi": "Vui lòng điền trường này.",
+   "en": "Please fill in this field."
+  },
+  "date_pick": {
+   "vi": "Chọn ngày",
+   "en": "Pick a date"
+  },
+  "money_value": {
+   "vi": "{value} đ",
+   "en": "{value} VND"
+  }
+ }
+}

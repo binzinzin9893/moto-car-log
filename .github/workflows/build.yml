@@ -1,0 +1,90 @@
+name: Build Moto/Car Log (iOS IPA + Android APK)
+
+# Manual trigger only: run from the Actions tab when a test build is needed.
+# Same proven shape as Pantry Expiry's workflow.
+on:
+  workflow_dispatch:
+
+jobs:
+  build-ios:
+    name: iOS unsigned IPA
+    runs-on: macos-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Flutter (match local toolchain)
+        uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.50.2'
+          channel: 'stable'
+          cache: true
+
+      - name: Install dependencies
+        run: flutter pub get
+
+      - name: Verify (analyze + test)
+        run: |
+          flutter analyze
+          flutter test
+
+      - name: Build iOS release without code signing
+        run: flutter build ios --release --no-codesign
+
+      - name: Package unsigned IPA
+        run: |
+          mkdir -p Payload
+          cp -R build/ios/iphoneos/Runner.app Payload/
+          # -y keeps symlinks inside the .app bundle as symlinks instead of
+          # following them, which is how an .ipa is expected to be packed.
+          zip -ry MotoCarLog-unsigned.ipa Payload
+          ls -lh MotoCarLog-unsigned.ipa
+
+      - name: Upload IPA artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: MotoCarLog-iOS-unsigned-ipa
+          path: MotoCarLog-unsigned.ipa
+          retention-days: 14
+
+  build-android:
+    name: Android release APK
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Setup Flutter (match local toolchain)
+        uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.50.2'
+          channel: 'stable'
+          cache: true
+
+      - name: Install dependencies
+        run: flutter pub get
+
+      - name: Verify (analyze + test)
+        run: |
+          flutter analyze
+          flutter test
+
+      # No release keystore exists yet, so Flutter signs the release APK
+      # with the debug key (template default). That is installable for
+      # sideload testing (e.g. LDPlayer); a real keystore is a pre-store
+      # step, not a test-build step.
+      - name: Build release APK
+        run: flutter build apk --release
+
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: MotoCarLog-Android-apk
+          path: build/app/outputs/flutter-apk/app-release.apk
+          retention-days: 14
