@@ -96,6 +96,13 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      # flutter-action's setup.sh shells out to `unzip`, which is not on
+      # PATH in Git Bash on current windows-latest images (run
+      # 48660445110 failed with exit 127). Git for Windows ships it.
+      - name: Put unzip on PATH for flutter-action
+        shell: pwsh
+        run: Add-Content $env:GITHUB_PATH "C:\Program Files\Git\usr\bin"
+
       - name: Setup Flutter (match local toolchain)
         uses: subosito/flutter-action@v2
         with:
